@@ -1,0 +1,8 @@
+{
+  "name": "TeacherHelper AI - 교사 행정 업무 지원 비서",
+  "description": "교육청 공문 검색 및 행정 업무 처리를 돕는 교사 전용 AI 비서 서비스입니다. 교육청별 맞춤 정보와 실시간 공문 검색 기능을 제공합니다.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
